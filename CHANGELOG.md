@@ -4,6 +4,10 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### 2026-12-10
+
+- docs: adopt repo-guides 4.0.0, replacing the frozen repo-docs: `Guide:` line in `CONTEXT.md`; new `AGENTS.md` (instructions template v6) pins every MUST conduct rule of the dev profile; ADR 0001's language exception becomes `Overrides: docs.language` (`docs/spec/2026-06-03-studio-website.md` stays in Chinese as written); `CLAUDE.md` is the single line `@AGENTS.md`
+
 ### 2026-11-20 — Adopt repo-docs layout
 
 - Add `CONTEXT.md` (`Profile: dev`), `docs/reference/glossary.md`, folder README indexes, `docs/plan/BACKLOG.md`, and ADR 0001 (Chinese spec kept as written).
