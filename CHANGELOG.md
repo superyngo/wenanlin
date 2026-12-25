@@ -6,6 +6,7 @@ All notable changes to this project are documented here.
 
 ### 2026-12-25
 
+- docs: re-pin to repo-guides 5.4.0 (instructions v8): the `conduct.approve-change` pin exempts the in-repo records `conduct.record-now` requires; no new MUST, no hunk skipped
 - docs: say in the README why the Web Analytics script must stay
 
 ### 2026-12-17
