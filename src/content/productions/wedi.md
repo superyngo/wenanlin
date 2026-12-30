@@ -5,9 +5,9 @@ type: github
 tags: [rust, tui, editor, cli]
 repo: superyngo/wedi
 featured: false
-order: 5
+order: 8
 stars: 0
-version: v0.10.0
+version: v0.11.1
 ---
 
 ## Overview
@@ -26,6 +26,8 @@ including terminals without Shift-key selection.
 - Alt+S selection mode for limited terminals
 - Tab/Shift+Tab indentation and fast keyboard navigation
 - Chinese character support and 7 built-in themes
+- Open and save in different encodings (`-f`, `-t`, `-e`), and convert between them
+- Atomic saves, with a warning when the file changed on disk
 - In-editor Help/About panel and conventional keybindings (F1, F3/Shift+F3, Ctrl+S save)
 
 ## Screenshot
@@ -41,5 +43,5 @@ wenget install wedi
 
 ```powershell
 # Windows one-liner
-$env:APP_NAME="wedi"; $env:REPO="superyngo/wedi"; $env:UNINSTALL="false"; irm https://gist.githubusercontent.com/superyngo/a6b786af38b8b4c2ce15a70ae5387bd7/raw/gpinstall.ps1 | iex
+$env:APP_NAME="wedi"; $env:REPO="superyngo/wedi"; $env:UNINSTALL="false"; irm https://gist.githubusercontent.com/superyngo/a6b786af38b8b4c2ce15a70ae5387bd7/raw/gpinstaller.ps1 | iex
 ```

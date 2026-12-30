@@ -27,10 +27,26 @@ export async function fetchGithubStats(
     const json = (await res.json()) as { stargazers_count?: number };
     return {
       stars: json.stargazers_count ?? fallback.stars,
-      version: fallback.version,
+      version: await fetchLatestRelease(repo, headers, fallback.version, fetchFn),
     };
   } catch {
     return { stars: fallback.stars, version: fallback.version };
+  }
+}
+
+async function fetchLatestRelease(
+  repo: string,
+  headers: Record<string, string>,
+  fallback: string | null,
+  fetchFn: Fetch,
+): Promise<string | null> {
+  try {
+    const res = await fetchFn(`https://api.github.com/repos/${repo}/releases/latest`, { headers });
+    if (!res.ok) throw new Error(`GitHub API ${res.status}`);
+    const json = (await res.json()) as { tag_name?: string };
+    return json.tag_name ?? fallback;
+  } catch {
+    return fallback;
   }
 }
 

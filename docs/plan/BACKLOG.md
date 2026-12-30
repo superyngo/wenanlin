@@ -29,3 +29,7 @@ last checked against the tree — not when it was opened.
 
 | ID | Finding | Closed by |
 |---|---|---|
+| W1 | Install commands on production pages failed (renamed gist scripts; sshi and wenv not on crates.io) | `CHANGELOG.md` 2026-12-30, feat: refresh productions |
+| W2 | Six of seven production pages showed an old version; wappman text was outdated | `CHANGELOG.md` 2026-12-30, feat: refresh productions |
+| W3 | The version was never fetched at build | `CHANGELOG.md` 2026-12-30, feat: refresh productions |
+| W4 | New public projects had no page; the owner chose tagy, wenmarks and wensdev on 2026-12-30 (confyg, wens-tui-lab and sshdr stay off for now) | `CHANGELOG.md` 2026-12-30, feat: refresh productions |

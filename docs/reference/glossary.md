@@ -16,6 +16,6 @@ A frontmatter label on a **Post** or **Production** used for filtering and tag p
 _Avoid_: Category, label.
 
 **Stats baseline**:
-Frontmatter values (GitHub stars, App Store version) used when the build-time fetch in
+Frontmatter values (GitHub stars and version, App Store rating and version) used when the build-time fetch in
 `src/lib/stats.ts` fails.
 _Avoid_: Fallback stats, default stats.

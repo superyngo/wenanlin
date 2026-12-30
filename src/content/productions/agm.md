@@ -7,7 +7,7 @@ repo: superyngo/agm
 featured: true
 order: 3
 stars: 0
-version: v0.15.0
+version: v0.19.1
 ---
 
 ## Overview
@@ -21,7 +21,7 @@ everywhere.
 
 - Centralized configuration for all AI CLI tools in one place
 - Symlink management (junctions + hardlinks on Windows)
-- Install skills and agents from local paths or git repos, with auto-update
+- Install skills, agents, and commands from local paths or git repos; updates list new items first and install them only when you ask
 - Interactive ratatui-based TUI to browse and toggle skills/agents
 - Multi-select with range-select and bulk install/uninstall in the Source Manager
 - Registry-driven: add tools by editing TOML, no code changes
@@ -40,5 +40,5 @@ wenget install agm
 
 ```bash
 # Linux / macOS
-curl -fsSL https://gist.githubusercontent.com/superyngo/a6b786af38b8b4c2ce15a70ae5387bd7/raw/gpinstall.sh | APP_NAME="agm" REPO="superyngo/agm" bash
+curl -fsSL https://gist.githubusercontent.com/superyngo/a6b786af38b8b4c2ce15a70ae5387bd7/raw/gpinstaller.sh | APP_NAME="agm" REPO="superyngo/agm" bash
 ```

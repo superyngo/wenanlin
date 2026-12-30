@@ -40,10 +40,10 @@ wenget install sshi
 
 ```bash
 # macOS / Linux
-cargo install sshi
+cargo install --git https://github.com/superyngo/sshi
 ```
 
 ```powershell
 # Windows
-$env:APP_NAME="sshi"; $env:REPO="superyngo/sshi"; irm https://gist.githubusercontent.com/superyngo/a6b786af38b8b4c2ce15a70ae5387bd7/raw/gpinstall.ps1 | iex
+$env:APP_NAME="sshi"; $env:REPO="superyngo/sshi"; irm https://gist.githubusercontent.com/superyngo/a6b786af38b8b4c2ce15a70ae5387bd7/raw/gpinstaller.ps1 | iex
 ```

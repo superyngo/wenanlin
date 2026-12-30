@@ -5,9 +5,9 @@ type: github
 tags: [rust, tui, shell, cli]
 repo: superyngo/wenv
 featured: false
-order: 4
+order: 7
 stars: 0
-version: v0.21.0
+version: v0.22.1
 ---
 
 ## Overview
@@ -25,6 +25,8 @@ statements, and lets you move entries between files safely.
 - Real-time fuzzy search across every file
 - Undo support for any operation
 - Smart parsing with confirm-before-save safety
+- Safe saves that keep a backup and preserve encoding and line endings
+- English and Traditional Chinese (zh-TW) UI
 - Scrollable in-app Help/About panel; honors `NO_COLOR`
 
 ## Screenshot
@@ -39,5 +41,5 @@ wenget install wenv
 ```
 
 ```bash
-cargo install wenv
+cargo install --git https://github.com/superyngo/wenv
 ```

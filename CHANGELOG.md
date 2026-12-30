@@ -6,6 +6,12 @@ All notable changes to this project are documented here.
 
 ### 2026-12-30
 
+- feat: refresh productions and fetch release versions at build
+  - Add production pages for tagy, wenmarks and wensdev
+  - Update the wenget, confy, wappman, agm, wedi and wenv pages to their latest releases
+  - Fix install commands that failed: the gist scripts are `gpinstaller.*`, and sshi and wenv install from Git, not crates.io
+  - Fetch the latest release tag at build; the frontmatter version is now the fallback
+  - Feature confy, tagy and wenmarks on the home page; mention web apps on the About page
 - docs: update to repo-guides 5.13.0 (instructions v10: the pins name the pace the owner may set, `conduct.pace`; no new MUST; new SHOULD `docs.working-preferences`, `conduct.pace`)
 
 ### 2026-12-29
