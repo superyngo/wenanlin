@@ -2,9 +2,14 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProductionCard from '../../components/ProductionCard.astro';
+import { getAllTags } from '../../lib/blog';
 
 const items = (await getCollection('productions')).sort((a, b) => a.data.order - b.data.order);
-const allTags = [...new Set(items.flatMap((i) => i.data.tags))].sort((a, b) => a.localeCompare(b));
+// A tag on one production would filter down to that one card, so it gets no button.
+const filterTags = getAllTags(items)
+  .filter((t) => t.count > 1)
+  .map((t) => t.tag)
+  .sort((a, b) => a.localeCompare(b));
 ---
 
 <BaseLayout title="Productions — wenanlin" description="Products and open-source work.">
@@ -16,10 +21,10 @@ const allTags = [...new Set(items.flatMap((i) => i.data.tags))].sort((a, b) => a
     <button data-type-filter="appstore">App Store</button>
   </div>
 
-  {allTags.length > 0 && (
+  {filterTags.length > 0 && (
     <div class="filters tag-filters" role="group" aria-label="Filter by tag">
       <button data-tag="all" class="active">All</button>
-      {allTags.map((t) => (
+      {filterTags.map((t) => (
         <button data-tag={t}>#{t}</button>
       ))}
     </div>
