@@ -9,6 +9,8 @@ All notable changes to this project are documented here.
 - feat: list only shared tags in the productions filter
   - A tag on a single production no longer gets a filter button; the cards still show every tag
   - Record in the backlog why the `taganize-design` model is not adopted, and when to look again
+- docs: update the path tag on the wenmarks page
+  - Write it as `/dev/web`, the form wenmarks 0.4.0 uses
 
 ### 2026-12-30
 

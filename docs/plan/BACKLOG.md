@@ -9,7 +9,6 @@ last checked against the tree — not when it was opened.
 
 | ID | Opened | Verified | Pri | Finding | Evidence | Effort | Acceptance |
 |---|---|---|---|---|---|---|---|
-| W5 | 2026-12-31 | 2026-12-31 | Low | The wenmarks page writes a path tag as `dev/web`; wenmarks 0.4.0 writes `/dev/web` and refuses `dev/web` when typed. Whether 0.4.0 is deployed was not checked | `src/content/productions/wenmarks.md` Overview; wenmarks `README.md` and commit `7e8bac9` | S | The page shows `/dev/web`, and the live app is 0.4.0 or later |
 
 ## Pending verification
 
@@ -35,3 +34,4 @@ last checked against the tree — not when it was opened.
 | W2 | Six of seven production pages showed an old version; wappman text was outdated | `CHANGELOG.md` 2026-12-30, feat: refresh productions |
 | W3 | The version was never fetched at build | `CHANGELOG.md` 2026-12-30, feat: refresh productions |
 | W4 | New public projects had no page; the owner chose tagy, wenmarks and wensdev on 2026-12-30 (confyg, wens-tui-lab and sshdr stay off for now) | `CHANGELOG.md` 2026-12-30, feat: refresh productions |
+| W5 | The wenmarks page wrote a path tag as `dev/web`; wenmarks 0.4.0, live since 2026-12-31, writes `/dev/web` | `CHANGELOG.md` 2026-12-31, docs: update the path tag |

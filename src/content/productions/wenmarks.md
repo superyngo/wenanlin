@@ -13,7 +13,7 @@ stars: 0
 
 wenmarks is a personal bookmark manager that works on your own
 [Raindrop.io](https://raindrop.io) account. It reads path tags such as
-`dev/web` as a tree, and keeps a local copy so browsing stays fast. I
+`/dev/web` as a tree, and keeps a local copy so browsing stays fast. I
 wrote it for my own use, and it is open for anyone to try.
 
 **Open it: [wenmarks.turkeyang.net](https://wenmarks.turkeyang.net/)**
